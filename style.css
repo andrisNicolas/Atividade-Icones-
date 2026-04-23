@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background: rgb(0, 0, 0);
+}
+
+#container-pai{
+    color: rgb(255, 255, 255);
+    margin: auto;
+    width: 60%;
+    text-align: center;
+    border: 1px solid rgb(58, 0, 146);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.titulo{
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(79, 3, 200);
+}
+
+.subtitulo{
+    margin-top: 15px;
+}
+
+.botao{
+    margin-top: 10px;
+}
+
+.div-experiencia{
+    margin-top: 8px;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], select, textarea{
+    background-color: #2e2c2c;
+    border-radius: 3px;
+    color: aliceblue;
+}
+
+span{
+    margin: 0 5px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+
+.titulo-skil{
+    margin-bottom: -15px;
+    margin-top: 18px;
+}
+
+.fa-sliders{
+    animation: girar 1s linear infinite;
+}
+
+.fa-phone{
+    animation: pulsar 1.5s linear infinite;
+}
+
+.fa-id-card{
+    animation: girar-ao-contrario 1.4s linear infinite;
+}
+
+label:hover span{
+    transform: rotate(360deg);
+    color: aqua;
+}
+
+@keyframes girar {
+    from{
+        transform: rotate(0deg);
+    } to {
+        transform: rotate(380deg);
+    }
+}
+
+@keyframes pulsar{
+    0% { transform: scale(1); }
+    50% { transform: scale(1.5); }
+    100% { transform: scale(1); }
+}
+
+@keyframes girar-ao-contrario {
+    from{
+        transform: rotate(0);
+    } to{
+        transform: rotate(-360deg);
+    }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de contato</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">    
+</head>
+
+<body>
+
+    <main id="container-pai">
+        <div class="container">
+            <h1 class="titulo">Cadastro de Pessoa</h1>
+            <p>Digite seus dados no formulario abaixo:</p>
+        </div>
+
+        <form action="">
+            <div class="container">
+                <label for=""><span class="fa-solid fa-user"></span><strong>Nome</strong></label>
+                <input type="text" name="nome" id="nome" required>
+            </div>
+            <div class="container">
+                <label for=""><span class="fa-solid fa-id-card"></span><strong>sobrenome</strong></label>
+                <input type="text" name="sobrenome" id="sobrenome" required>
+            </div>
+
+            <div class="container">
+                <h2 class="subtitulo">Dados de contato</h2>
+                <label for=""><span class="fa-solid fa-inbox"></span><strong>E-mail:</strong></label>
+                <input type="email" name="email" id="email" required> <br>
+                <label for=""><span class="fa-solid fa-phone"></span><strong>Telefone:</strong></label>
+                <input type="tel" name="telefone" placeholder="(00)00000-0000" required>
+            </div>
+
+            <div class="container">
+                <h2 class="subtitulo"><span class="fa-brands fa-linkedin"></span>informacoes empresariais:</h2>
+                <fieldset>
+                    <label for=""><strong>Profissão:</strong></label>
+                    <label for="">
+                        <input type="radio" name="profissao" checked required> Medico
+                    </label>
+                    <label for="">
+                        <input type="radio" name="profissao" required> Programador
+                    </label>
+                    <label for="">
+                        <input type="radio" name="profissoa" required> Advogado
+                    </label>
+                </fieldset>
+            </div>
+
+            <div class="container">
+                <h2 class="subtitulo"><span class="fa-solid fa-sliders"></span>Selecione sua experiencia</h2>
+                <select name="skills" id="skills">
+                    <option>Nenhuma Experiaencia</option>
+                    <option>+6 meses</option>
+                    <option>+1 Ano</option>
+                    <option>+5 Anos</option>
+                    <option>+10 Anos</option>
+                </select>
+            </div>
+
+            <div class="container">
+                <label class="titulo-skil" for=""><span class="fa-solid fa-address-book"></span>Quais suas skills?</label> <br>
+                <label class="div-experiencia" for="">Analises de sistemas</label> <input type="checkbox" required>
+                <label class="div-experiencia" for="">Trabalho em equipe</label> <input type="checkbox" required>
+                <label class="div-experiencia" for="">dissertação</label> <input type="checkbox" required>
+                <label class="div-experiencia" for="">Boa comunicação</label> <input type="checkbox" required>
+            </div>
+
+            <div class="container">
+                <label for="">Conte sua experiencia:</label>
+                <textarea name="" id=""></textarea>
+            </div>
+
+            <button class="botao" type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+
+</html>
